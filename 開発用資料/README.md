@@ -4,6 +4,10 @@
 
 1.7では、切替スイッチの配線の「2番ピン」を「スイッチの2番ピン（中央の端子）」、RasPi Zero W版のピンアサイン表の見出しを「RasPiのピン番号(wiringPi番号)」と明記し、誤記（PQ3RD23、「切り替えスイッチ付きモデル」、「RumiCarの動作確認方法.pdf」へのリンク）を直しました。
 
+2026年12月30日に、「RumiCarの作り方」（日本語版）の一部の文字が表示されない・行が重なる不具合を直しました（内容とバージョンは1.7のままです）。
+
+「RumiCarの動作確認方法」はテキスト1.4（2026年12月30日版）です。1.4では、Arduino IDE 2、ライブラリマネージャからのインストール、Type-C端子のコンピュータモジュールの設定、GitHubからのプログラムの入手方法を、現在の手順に合わせました。
+
 The build guide is also available in English: [How to Build a RumiCar.pdf](How%20to%20Build%20a%20RumiCar.pdf) (text version 1.7).
 
 1.RumiCarを自作する場合はまず「RumiCarの作り方」をご覧頂きRumiCarを作製後、作製したコンピュータモジュールとRumiCarが正しく作成できているかの確認のために
