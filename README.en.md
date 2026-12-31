@@ -51,6 +51,7 @@ The images below link to YouTube videos — click to watch:
 | [**RumiCarRos**](https://github.com/RumiCar-group/RumiCarRos) | ROS 2 support for RumiCar | 3 |
 | [**RumiCar-Zero2Cam**](https://github.com/RumiCar-group/RumiCar-Zero2Cam) | RumiCar on Raspberry Pi Zero 2 W with camera: onboard C++ driving program, C# PC driving manager, and the standard SD card image (from Releases) | 1 |
 | [**RumiCar-lib**](https://github.com/RumiCar-group/RumiCar-lib) | Source of the Arduino library (install via the Arduino IDE Library Manager - no need to download from here) | - |
+| [**RumiCar-eLearning**](https://github.com/RumiCar-group/RumiCar-eLearning) | RumiCar e-Learning へのコメント・改良案の受付窓口。Issues からどうぞ。 / Comments and ideas for the RumiCar e-Learning lessons - please open an issue. | - |
 | [**RumiCar-AutoPost-Guide**](https://github.com/RumiCar-group/RumiCar-AutoPost-Guide) | Publish a WordPress post; What's New and the Facebook Page update automatically. A bilingual methods guide (ja/en) — setup, pitfalls, and log-based verification. | - |
 | [**RumiCar-ReleaseNotes-Guide**](https://github.com/RumiCar-group/RumiCar-ReleaseNotes-Guide) | Publish a GitHub Release, get paired JA/EN WordPress articles automatically — a methods guide with the reference implementation from rumicar.com | - |
 | [**RumiCarEX**](https://github.com/RumiCar-group/RumiCarEX) | Fork of a related project (derived vehicle) | - |
